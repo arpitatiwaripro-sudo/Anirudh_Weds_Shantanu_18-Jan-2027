@@ -1,7 +1,7 @@
 'use client';
 import {useEffect,useRef,useState} from 'react';
 import {Logo} from './Intro';
-const photos=['couple.jpg','groom-family.jpg','Img1.JPG','Img2.JPG','Img3.JPG','Img4.JPG','Img5.JPG','Img6.JPG','Img7.JPG','Img8.JPG','Img9.JPG','Img10.JPG','Img11.JPG','Img12.JPG','Img13.JPG','Img14.JPG'];
+const photos=['couple.jpg','Img1.jpg','Img2.jpg','Img3.jpg','Img4.jpg','Img5.jpg','Img6.jpg','Img7.jpg','Img8.jpg','Img9.jpg','Img10.jpg','Img11.jpg','Img12.jpg','Img13.jpg','Img14.jpg'];
 const fns=[['हल्दी','रविवार, 17 जनवरी 2027','सायं 4:00 बजे','वर निवास','हल्दी की रस्म में आपका स्नेहपूर्ण स्वागत है','परिधान: नीला'],
 ['लगन','सोमवार, 18 जनवरी 2027','दोपहर 2:00 बजे','वर निवास','शुभ लगन की मंगल बेला में आप सादर आमंत्रित हैं'],
 ['प्रीतिभोज','सोमवार, 18 जनवरी 2027','सायं 5:00 बजे','सोना हवेली','स्नेह भोज में सपरिवार पधारकर हमें अनुगृहीत करें'],
